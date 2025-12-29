@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>KeshavSoft TaskManager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<div id="toast"></div>
+<body>
+
+<header>
+  <h1>KeshavSoft TaskManager</h1>
+  <p>Professional Task Management Dashboard</p>
+</header>
+
+<section class="cards">
+  <div class="card add" onclick="toggle('add')">➕ Add Task</div>
+  <div class="card view" onclick="toggle('view')">📊 Dashboard</div>
+  <div class="card edit" onclick="toggle('edit')">✏ Update</div>
+  <div class="card delete" onclick="toggle('delete')">🗑 Remove</div>
+</section>
+
+<section id="add" class="panel">
+  <h3>Create New Task</h3>
+  <input id="taskInput" placeholder="Task title">
+  <input id="taskDate" type="date">
+  <input id="taskTime" type="time">
+  <button onclick="addTask()">Add Task</button>
+</section>
+
+<section id="view" class="panel"></section>
+
+<section id="edit" class="panel">
+  <h3>Update Task</h3>
+  <input id="editTitle" placeholder="Updated title">
+  <input id="editDate" type="date">
+  <input id="editTime" type="time">
+</section>
+
+<section id="delete" class="panel"></section>
+
+<script src="script.js"></script>
+</body>
+</html>

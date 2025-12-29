@@ -1,0 +1,84 @@
+*{box-sizing:border-box;font-family:Segoe UI}
+body{margin:0;background:#eef2ff}
+
+header{
+  background:linear-gradient(135deg,#1e3a8a,#2563eb);
+  color:white;text-align:center;padding:20px
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:15px;padding:20px
+}
+
+.card{
+  padding:25px;border-radius:14px;
+  text-align:center;font-size:18px;
+  box-shadow:0 6px 14px rgba(0,0,0,.12);
+  cursor:pointer;transition:.2s
+}
+
+.card:hover{transform:translateY(-4px)}
+
+.add{background:#dcfce7}
+.view{background:#e0e7ff}
+.edit{background:#fef9c3}
+.delete{background:#fee2e2}
+
+.panel{
+  display:none;margin:20px;
+  background:#f8fafc;
+  padding:20px;border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,.1)
+}
+
+.panel h3{margin-top:0;color:#1e3a8a}
+
+.panel input{
+  width:100%;padding:10px;margin-bottom:10px
+}
+
+.panel button{
+  padding:10px;background:#2563eb;color:white;
+  border:none;border-radius:6px;cursor:pointer
+}
+
+.task{
+  background:#f1f5f9;
+  border-left:5px solid #2563eb;
+  padding:15px;border-radius:10px;
+  margin-bottom:12px
+}
+
+.task b{font-size:16px}
+.task small{display:block;color:#555;margin-top:4px}
+
+.task span{
+  display:inline-block;
+  margin-top:8px;margin-right:10px;
+  padding:4px 8px;border-radius:6px;
+  background:#e0e7ff;font-size:13px;
+  cursor:pointer
+}
+
+.task .del{background:#fecaca;color:#991b1b}
+#toast{
+  position:fixed;
+  bottom:30px;
+  right:30px;
+  background:#1e3a8a;
+  color:white;
+  padding:12px 18px;
+  border-radius:8px;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .4s, transform .4s;
+  transform:translateY(20px);
+  box-shadow:0 6px 15px rgba(0,0,0,.2);
+}
+
+#toast.show{
+  opacity:1;
+  transform:translateY(0);
+}
